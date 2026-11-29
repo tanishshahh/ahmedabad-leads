@@ -2,6 +2,57 @@
  "updated": "2026-11-29",
  "leads": [
   {
+   "id": "2026-11-29-local-stavaneyeclinic",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "local",
+   "name": "Stavan Eye Clinic",
+   "niche": "Dental / skin / physio clinic",
+   "area": "Ahmedabad",
+   "lat": 23.01126,
+   "lon": 72.5645,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 15,000 - 30,000",
+   "site": "",
+   "phone": "9825296016",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Appointment website with online booking and WhatsApp enquiry",
+   "price": "INR 15,000 - 30,000",
+   "upsell": "Monthly Google profile + reminders retainer INR 4,000",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the appointment website with online booking and whatsapp enquiry.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "9825296016"
+    ]
+   },
+   "email_subject": "A website for Stavan Eye Clinic",
+   "email_body": "Hello Stavan Eye Clinic team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at dental businesses in Ahmedabad, i could not find an official website for Stavan Eye Clinic when searching online.\n\nI can help with a appointment website with online booking and WhatsApp enquiry. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Monthly Google profile + reminders retainer INR 4,000",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a dental / skin / physio clinic, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Stavan Eye Clinic team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for Stavan Eye Clinic when searching online. I can help with a appointment website with online booking and whatsapp enquiry. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
    "id": "2026-11-29-local-divyapathscienceschool",
    "date": "2026-11-29",
    "auto": true,
