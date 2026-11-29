@@ -1,6 +1,531 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "leads": [
+  {
+   "id": "2026-11-29-local-divyapathscienceschool",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "local",
+   "name": "Divyapath Science School",
+   "niche": "Coaching / school / training academy",
+   "area": "Ahmedabad",
+   "lat": 23.0508,
+   "lon": 72.54283,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "",
+   "phone": "",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A website for Divyapath Science School",
+   "email_body": "Hello Divyapath Science School team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at coaching businesses in Ahmedabad, i could not find an official website for Divyapath Science School when searching online.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Fee reminder / enquiry CRM automation INR 10,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Divyapath Science School team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for Divyapath Science School when searching online. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-local-shrutimaternityandsurgic",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "local",
+   "name": "Shruti Maternity and Surgical Nursing Home",
+   "niche": "Dental / skin / physio clinic",
+   "area": "Ahmedabad",
+   "lat": 23.05662,
+   "lon": 72.54487,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 15,000 - 30,000",
+   "site": "",
+   "phone": "9824162365",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Appointment website with online booking and WhatsApp enquiry",
+   "price": "INR 15,000 - 30,000",
+   "upsell": "Monthly Google profile + reminders retainer INR 4,000",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the appointment website with online booking and whatsapp enquiry.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "9824162365"
+    ]
+   },
+   "email_subject": "A website for Shruti Maternity and Surgical Nursing Home",
+   "email_body": "Hello Shruti Maternity and Surgical Nursing Home team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at dental businesses in Ahmedabad, i could not find an official website for Shruti Maternity and Surgical Nursing Home when searching online.\n\nI can help with a appointment website with online booking and WhatsApp enquiry. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Monthly Google profile + reminders retainer INR 4,000",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a dental / skin / physio clinic, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Shruti Maternity and Surgical Nursing Home team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for Shruti Maternity and Surgical Nursing Home when searching online. I can help with a appointment website with online booking and whatsapp enquiry. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-local-satvavikasschool",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "local",
+   "name": "Satva Vikas School",
+   "niche": "Coaching / school / training academy",
+   "area": "Ahmedabad",
+   "lat": 23.04158,
+   "lon": 72.49591,
+   "approx_location": false,
+   "score": 7,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://sattvavikas.com/",
+   "phone": "+91 79 29705588",
+   "chips": [
+    "Outdated",
+    "Weak SEO"
+   ],
+   "findings": [
+    "Footer copyright still says 2013 (looks outdated).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: Footer copyright still says 2013 (looks outdated). Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "‎sattvavikas_info@sattvavikas.com",
+     "sattvavikas_info@sattvavikas.com"
+    ],
+    "whatsapp": "+919712765533",
+    "phones": [
+     "+91 79 29705588",
+     "+919712765533",
+     "+917929702770"
+    ]
+   },
+   "email_subject": "A quick idea for Satva Vikas School's website",
+   "email_body": "Hello Satva Vikas School team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at coaching businesses in Ahmedabad, i noticed your website looks like it has not been updated in a while.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "INR 5,000 - 12,000 setup, or INR 3,000 - 6,000/month"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Satva Vikas School team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I noticed your website looks like it has not been updated in a while. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-local-32pearlsmultispecialityd",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "local",
+   "name": "32 PEARLS Multispeciality Dental Clinic",
+   "niche": "Dental / skin / physio clinic",
+   "area": "Ahmedabad",
+   "lat": 23.05713,
+   "lon": 72.54947,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 15,000 - 30,000",
+   "site": "",
+   "phone": "",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Appointment website with online booking and WhatsApp enquiry",
+   "price": "INR 15,000 - 30,000",
+   "upsell": "Monthly Google profile + reminders retainer INR 4,000",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the appointment website with online booking and whatsapp enquiry.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A website for 32 PEARLS Multispeciality Dental Clinic",
+   "email_body": "Hello 32 PEARLS Multispeciality Dental Clinic team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at dental businesses in Ahmedabad, i could not find an official website for 32 PEARLS Multispeciality Dental Clinic when searching online.\n\nI can help with a appointment website with online booking and WhatsApp enquiry. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Monthly Google profile + reminders retainer INR 4,000",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a dental / skin / physio clinic, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi 32 PEARLS Multispeciality Dental Clinic team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for 32 PEARLS Multispeciality Dental Clinic when searching online. I can help with a appointment website with online booking and whatsapp enquiry. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-india-janakientnursinghome",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "india",
+   "name": "Janaki E.N.T. Nursing Home",
+   "niche": "Dental / skin / physio clinic",
+   "area": "Chennai",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "INR 15,000 - 30,000",
+   "site": "http://www.janakient.com/",
+   "phone": "",
+   "chips": [
+    "No HTTPS",
+    "Outdated"
+   ],
+   "findings": [
+    "Site is not served over HTTPS (browser shows 'Not secure').",
+    "Footer copyright still says 2024 (looks outdated)."
+   ],
+   "offer": "Appointment website with online booking and WhatsApp enquiry",
+   "price": "INR 15,000 - 30,000",
+   "upsell": "Monthly Google profile + reminders retainer INR 4,000",
+   "pitch": "Lead with: Site is not served over HTTPS (browser shows 'Not secure'). Then show a quick mock/fix and the appointment website with online booking and whatsapp enquiry.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "madipakkam@jaysdental.com",
+     "dr_vijaybaskar@yahoo.co.in",
+     "janakientnh@gmail.com"
+    ],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A quick idea for Janaki E.N.T. Nursing Home's website",
+   "email_body": "Hello Janaki E.N.T. Nursing Home team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at dental businesses in Chennai, i noticed your website shows a 'Not secure' warning in browsers.\n\nI can help with a appointment website with online booking and WhatsApp enquiry. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Security and trust fix",
+     "detail": "Install an SSL certificate and force HTTPS so browsers stop showing 'Not secure' on forms. Usually 1-2 days; best bundled with a redesign.",
+     "price": "INR 2,000 - 5,000"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Monthly Google profile + reminders retainer INR 4,000",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a dental / skin / physio clinic, new enquiries are what pay the bills, so start with 'Security and trust fix' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Janaki E.N.T. Nursing Home team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website shows a 'Not secure' warning in browsers. I can help with a appointment website with online booking and whatsapp enquiry. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-india-alnizamidarbar",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "india",
+   "name": "Al Nizami Darbar",
+   "niche": "Restaurant / cafe chain",
+   "area": "Mumbai",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 30,000",
+   "site": "https://alnizamidarbar.com/",
+   "phone": "+91 70457 20000;+91 70457 30000",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "INR 12,000 - 30,000",
+   "upsell": "Review + loyalty automation INR 10,000+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "contact@alnizamidarbar.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 70457 20000;+91 70457 30000",
+     "7045720000",
+     "7045730000"
+    ]
+   },
+   "email_subject": "A quick idea for Al Nizami Darbar's website",
+   "email_body": "Hello Al Nizami Darbar team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Mumbai, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Al Nizami Darbar team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-india-nammaveeduvasantabhavan",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "india",
+   "name": "Namma Veedu Vasanta Bhavan",
+   "niche": "Restaurant / cafe chain",
+   "area": "Chennai",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 30,000",
+   "site": "https://www.vasantabhavan.in/",
+   "phone": "+044 4862 2498",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "INR 12,000 - 30,000",
+   "upsell": "Review + loyalty automation INR 10,000+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "customercare@vasantabhavan.in"
+    ],
+    "whatsapp": "+919841399994",
+    "phones": [
+     "+044 4862 2498",
+     "+919841399994"
+    ]
+   },
+   "email_subject": "A quick idea for Namma Veedu Vasanta Bhavan's website",
+   "email_body": "Hello Namma Veedu Vasanta Bhavan team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Chennai, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Namma Veedu Vasanta Bhavan team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-intl-cakesnladders",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "intl",
+   "name": "Cakes n Ladders",
+   "niche": "Restaurant / cafe chain",
+   "area": "Auckland, New Zealand",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://cakesnladders.co.nz/",
+   "phone": "+64 21 216 5514",
+   "chips": [
+    "Outdated",
+    "Weak SEO"
+   ],
+   "findings": [
+    "Footer copyright still says 2019 (looks outdated).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: Footer copyright still says 2019 (looks outdated). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@cakesnladders.co.nz"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+64 21 216 5514",
+     "+64212165514",
+     "+640212165514"
+    ]
+   },
+   "email_subject": "A quick idea for Cakes n Ladders's website",
+   "email_body": "Hello Cakes n Ladders team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Auckland, New Zealand, i noticed your website looks like it has not been updated in a while.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "USD 150 - 350 setup, or USD 100 - 200/month"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "USD 300 - 600"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Cakes n Ladders team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website looks like it has not been updated in a while. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-intl-mrcagney",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "intl",
+   "name": "MRCagney",
+   "niche": "CA / law / consulting / insurance firm",
+   "area": "Auckland, New Zealand",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 750",
+   "site": "https://www.mrcagney.com/",
+   "phone": "",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Credible professional website with service pages and enquiry/appointment flow",
+   "price": "USD 350 - 750",
+   "upsell": "Client document portal or reminder automation USD 450+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the credible professional website with service pages and enquiry/appointment flow.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "cjoseph@mrcagney.com"
+    ],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A quick idea for MRCagney's website",
+   "email_body": "Hello MRCagney team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at ca businesses in Auckland, New Zealand, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a credible professional website with service pages and enquiry/appointment flow. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Credible professional website with service pages and enquiry/appointment flow. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a ca / law / consulting / insurance firm, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi MRCagney team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a credible professional website with service pages and enquiry/appointment flow. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-11-29-intl-delightspiceindiancuisin",
+   "date": "2026-11-29",
+   "auto": true,
+   "region": "intl",
+   "name": "Delight Spice Indian Cuisine",
+   "niche": "Restaurant / cafe chain",
+   "area": "Auckland, New Zealand",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "USD 350 - 900",
+   "site": "https://www.delightspice.com/",
+   "phone": "+64 3 529 1897",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "+64 3 529 1897"
+    ]
+   },
+   "email_subject": "A quick idea for Delight Spice Indian Cuisine's website",
+   "email_body": "Hello Delight Spice Indian Cuisine team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Auckland, New Zealand, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Delight Spice Indian Cuisine team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
   {
    "id": "2026-11-28-local-zencafe",
    "date": "2026-11-28",
