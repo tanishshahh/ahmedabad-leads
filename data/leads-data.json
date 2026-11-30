@@ -1,6 +1,442 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "leads": [
+  {
+   "id": "2026-12-01-local-romano",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "local",
+   "name": "Romano",
+   "niche": "Showroom / jeweller / furniture / boutique",
+   "area": "Ahmedabad",
+   "lat": 23.0328,
+   "lon": 72.56039,
+   "approx_location": false,
+   "score": 7,
+   "budget": "INR 15,000 - 40,000",
+   "site": "https://romanospizzacafe.com/",
+   "phone": "7249938500",
+   "chips": [
+    "No booking/enquiry",
+    "Outdated",
+    "Weak SEO"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold).",
+    "Footer copyright still says 2024 (looks outdated).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Catalog website with WhatsApp ordering and enquiry button",
+   "price": "INR 15,000 - 40,000",
+   "upsell": "Inventory / catalog dashboard INR 25,000+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the catalog website with whatsapp ordering and enquiry button.",
+   "verify": true,
+   "site_source": "web search",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "7249938500"
+    ]
+   },
+   "email_subject": "A quick idea for Romano's website",
+   "email_body": "Hello Romano team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at showroom businesses in Ahmedabad, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a catalog website with WhatsApp ordering and enquiry button. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Catalog website with WhatsApp ordering and enquiry button. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "INR 5,000 - 12,000 setup, or INR 3,000 - 6,000/month"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a showroom / jeweller / furniture / boutique, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Romano team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a catalog website with whatsapp ordering and enquiry button. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-local-bstargym",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "local",
+   "name": "B star Gym",
+   "niche": "Gym / salon / spa / events",
+   "area": "Ahmedabad",
+   "lat": 23.0421,
+   "lon": 72.49293,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 10,000 - 20,000",
+   "site": "https://www.starfall.com/",
+   "phone": "+91 98250 09860",
+   "chips": [
+    "Outdated"
+   ],
+   "findings": [
+    "Footer copyright still says 2002 (looks outdated)."
+   ],
+   "offer": "Membership / booking website with WhatsApp and offers page",
+   "price": "INR 10,000 - 20,000",
+   "upsell": "Membership renewal reminder automation INR 10,000+",
+   "pitch": "Lead with: Footer copyright still says 2002 (looks outdated). Then show a quick mock/fix and the membership / booking website with whatsapp and offers page.",
+   "verify": true,
+   "site_source": "web search",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "+91 98250 09860"
+    ]
+   },
+   "email_subject": "A quick idea for B star Gym's website",
+   "email_body": "Hello B star Gym team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at gym businesses in Ahmedabad, i noticed your website looks like it has not been updated in a while.\n\nI can help with a membership / booking website with WhatsApp and offers page. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Membership / booking website with WhatsApp and offers page. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a gym / salon / spa / events, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi B star Gym team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I noticed your website looks like it has not been updated in a while. I can help with a membership / booking website with whatsapp and offers page. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-india-selectdecorware",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "india",
+   "name": "Select Decorware",
+   "niche": "Showroom / jeweller / furniture / boutique",
+   "area": "Lucknow",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 8,
+   "budget": "INR 15,000 - 40,000",
+   "site": "http://selectdecorware.com/",
+   "phone": "+91 9277318035",
+   "chips": [
+    "Needs manual review",
+    "Not mobile friendly"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually.",
+    "No mobile viewport setting found in the page source."
+   ],
+   "offer": "Catalog website with WhatsApp ordering and enquiry button",
+   "price": "INR 15,000 - 40,000",
+   "upsell": "Inventory / catalog dashboard INR 25,000+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the catalog website with whatsapp ordering and enquiry button.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "selectdecorware@gmail.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 9277318035"
+    ]
+   },
+   "email_subject": "A quick idea for Select Decorware's website",
+   "email_body": "Hello Select Decorware team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at showroom businesses in Lucknow, i noticed your website does not seem to be set up for mobile screens.\n\nI can help with a catalog website with WhatsApp ordering and enquiry button. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Mobile-first redesign",
+     "detail": "Most local searches happen on phones. Rebuild layouts for small screens: readable text, big tap targets, faster loading, clear services and contact sections.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Inventory / catalog dashboard INR 25,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a showroom / jeweller / furniture / boutique, new enquiries are what pay the bills, so start with 'Mobile-first redesign' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Select Decorware team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website does not seem to be set up for mobile screens. I can help with a catalog website with whatsapp ordering and enquiry button. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-india-nationalpostgraduatecoll",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "india",
+   "name": "National Post Graduate College",
+   "niche": "Coaching / school / training academy",
+   "area": "Lucknow",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://www.npgc.in/",
+   "phone": "+915222618312",
+   "chips": [
+    "Outdated",
+    "Weak SEO"
+   ],
+   "findings": [
+    "Footer copyright still says 2016 (looks outdated).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: Footer copyright still says 2016 (looks outdated). Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "support@npgc.in"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+915222618312",
+     "+91522618312",
+     "+919335519893"
+    ]
+   },
+   "email_subject": "A quick idea for National Post Graduate College's website",
+   "email_body": "Hello National Post Graduate College team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at coaching businesses in Lucknow, i noticed your website looks like it has not been updated in a while.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "INR 5,000 - 12,000 setup, or INR 3,000 - 6,000/month"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi National Post Graduate College team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website looks like it has not been updated in a while. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-india-lamartinirecollegeluckno",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "india",
+   "name": "La Martinière College, Lucknow",
+   "niche": "Coaching / school / training academy",
+   "area": "Lucknow",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://www.lamartinierelucknow.org/website/home",
+   "phone": "+91 94544 69226",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "principal@lamartinierelucknow.org"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 94544 69226"
+    ]
+   },
+   "email_subject": "A quick idea for La Martinière College, Lucknow's website",
+   "email_body": "Hello La Martinière College, Lucknow team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at coaching businesses in Lucknow, i had a look at your online presence and see a few quick wins.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi La Martinière College, Lucknow team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I had a look at your online presence and see a few quick wins. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-intl-zabarjadjewelrygoldsouq",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "intl",
+   "name": "Zabarjad Jewelry Gold Souq",
+   "niche": "Showroom / jeweller / furniture / boutique",
+   "area": "Doha, Qatar",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 8,
+   "budget": "USD 450 - 1,200",
+   "site": "https://zabarjadjewelry.com/cgi-sys/suspendedpage.cgi",
+   "phone": "+97433007548",
+   "chips": [
+    "Needs manual review",
+    "Not mobile friendly"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually.",
+    "No mobile viewport setting found in the page source."
+   ],
+   "offer": "Catalog website with WhatsApp ordering and enquiry button",
+   "price": "USD 450 - 1,200",
+   "upsell": "Inventory / catalog dashboard USD 750+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the catalog website with whatsapp ordering and enquiry button.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@zabarjadjewelry.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+97433007548"
+    ]
+   },
+   "email_subject": "A quick idea for Zabarjad Jewelry Gold Souq's website",
+   "email_body": "Hello Zabarjad Jewelry Gold Souq team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at showroom businesses in Doha, Qatar, i noticed your website does not seem to be set up for mobile screens.\n\nI can help with a catalog website with WhatsApp ordering and enquiry button. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Mobile-first redesign",
+     "detail": "Most local searches happen on phones. Rebuild layouts for small screens: readable text, big tap targets, faster loading, clear services and contact sections.",
+     "price": "USD 350 - 750"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Inventory / catalog dashboard INR 25,000+",
+     "price": "USD 750 - 2,400"
+    }
+   ],
+   "ideas_note": "For a showroom / jeweller / furniture / boutique, new enquiries are what pay the bills, so start with 'Mobile-first redesign' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Zabarjad Jewelry Gold Souq team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website does not seem to be set up for mobile screens. I can help with a catalog website with whatsapp ordering and enquiry button. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-intl-nobu",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "intl",
+   "name": "Nobu",
+   "niche": "Restaurant / cafe chain",
+   "area": "Doha, Qatar",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://www.noburestaurants.com/",
+   "phone": "+974 4494 8600",
+   "chips": [
+    "No booking/enquiry",
+    "Weak SEO"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "bassz@noburestaurants.com",
+     "atlanta@noburestaurants.com",
+     "chicago.events@noburestaurants.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+974 4494 8600"
+    ]
+   },
+   "email_subject": "A quick idea for Nobu's website",
+   "email_body": "Hello Nobu team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Doha, Qatar, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "USD 150 - 350 setup, or USD 100 - 200/month"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Nobu team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-01-intl-diamondshouse",
+   "date": "2026-12-01",
+   "auto": true,
+   "region": "intl",
+   "name": "Diamonds House",
+   "niche": "Showroom / jeweller / furniture / boutique",
+   "area": "Doha, Qatar",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "USD 450 - 1,200",
+   "site": "https://diamondshouse.com.qa/password",
+   "phone": "+974 4441 2233",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Catalog website with WhatsApp ordering and enquiry button",
+   "price": "USD 450 - 1,200",
+   "upsell": "Inventory / catalog dashboard USD 750+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the catalog website with whatsapp ordering and enquiry button.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "sales@diamondshouse.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+974 4441 2233"
+    ]
+   },
+   "email_subject": "A quick idea for Diamonds House's website",
+   "email_body": "Hello Diamonds House team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at showroom businesses in Doha, Qatar, i had a look at your online presence and see a few quick wins.\n\nI can help with a catalog website with WhatsApp ordering and enquiry button. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Catalog website with WhatsApp ordering and enquiry button. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a showroom / jeweller / furniture / boutique, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Diamonds House team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I had a look at your online presence and see a few quick wins. I can help with a catalog website with whatsapp ordering and enquiry button. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
   {
    "id": "2026-11-30-local-patidar",
    "date": "2026-11-30",
