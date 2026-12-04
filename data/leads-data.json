@@ -1,6 +1,355 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "leads": [
+  {
+   "id": "2026-12-04-local-lakmeacademycgroad",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "local",
+   "name": "Lakme Academy CG Road",
+   "niche": "Coaching / school / training academy",
+   "area": "Ahmedabad",
+   "lat": 23.0346,
+   "lon": 72.56026,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://www.lakme-academy.com/",
+   "phone": "+91 7490052020",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "lakmeaptech-placements@aptech.co.in"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 7490052020",
+     "18002668630",
+     "18002668830"
+    ]
+   },
+   "email_subject": "A quick idea for Lakme Academy CG Road's website",
+   "email_body": "Hello Lakme Academy CG Road team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at coaching businesses in Ahmedabad, i had a look at your online presence and see a few quick wins.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Lakme Academy CG Road team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I had a look at your online presence and see a few quick wins. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-local-mintacademyforhairbeauty",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "local",
+   "name": "Mint Academy for Hair - Beauty - Makeup",
+   "niche": "Coaching / school / training academy",
+   "area": "Ahmedabad",
+   "lat": 23.03458,
+   "lon": 72.56028,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://mintacademy.co.in/",
+   "phone": "+91 74900 52020",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "sales@trust.domains",
+     "you@company.com",
+     "privacy@trust.domains"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 74900 52020"
+    ]
+   },
+   "email_subject": "A quick idea for Mint Academy for Hair - Beauty - Makeup's website",
+   "email_body": "Hello Mint Academy for Hair - Beauty - Makeup team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at coaching businesses in Ahmedabad, i had a look at your online presence and see a few quick wins.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Mint Academy for Hair - Beauty - Makeup team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I had a look at your online presence and see a few quick wins. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-india-esitesnetworkwebsitedesi",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "india",
+   "name": "eSites Network Website Design and Consulting",
+   "niche": "CA / law / consulting / insurance firm",
+   "area": "Jaipur",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://www.esitez.net/",
+   "phone": "+91 141 221 2215",
+   "chips": [
+    "Outdated"
+   ],
+   "findings": [
+    "Footer copyright still says 2019 (looks outdated)."
+   ],
+   "offer": "Credible professional website with service pages and enquiry/appointment flow",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Client document portal or reminder automation INR 15,000+",
+   "pitch": "Lead with: Footer copyright still says 2019 (looks outdated). Then show a quick mock/fix and the credible professional website with service pages and enquiry/appointment flow.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "sales@esitez.net",
+     "support@esitez.net"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 141 221 2215",
+     "+911412212215",
+     "+919314505074"
+    ]
+   },
+   "email_subject": "A quick idea for eSites Network Website Design and Consulting's website",
+   "email_body": "Hello eSites Network Website Design and Consulting team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at ca businesses in Jaipur, i noticed your website looks like it has not been updated in a while.\n\nI can help with a credible professional website with service pages and enquiry/appointment flow. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Credible professional website with service pages and enquiry/appointment flow. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a ca / law / consulting / insurance firm, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi eSites Network Website Design and Consulting team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website looks like it has not been updated in a while. I can help with a credible professional website with service pages and enquiry/appointment flow. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-india-3dwalaarchitectureandint",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "india",
+   "name": "3D Wala (Architecture and Interior Design}",
+   "niche": "Real estate / interior / architect",
+   "area": "Jaipur",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 15,000 - 35,000",
+   "site": "https://www.3dwala.in/",
+   "phone": "",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Portfolio / project showcase website with enquiry capture",
+   "price": "INR 15,000 - 35,000",
+   "upsell": "Lead CRM + WhatsApp follow-up INR 20,000+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the portfolio / project showcase website with enquiry capture.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "in3dwala@gmail.com"
+    ],
+    "whatsapp": "+918302490756",
+    "phones": []
+   },
+   "email_subject": "A quick idea for 3D Wala (Architecture and Interior Design}'s website",
+   "email_body": "Hello 3D Wala (Architecture and Interior Design} team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at real estate businesses in Jaipur, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a portfolio / project showcase website with enquiry capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Portfolio / project showcase website with enquiry capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    }
+   ],
+   "ideas_note": "For a real estate / interior / architect, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi 3D Wala (Architecture and Interior Design} team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a portfolio / project showcase website with enquiry capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-india-defencepublicschool",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "india",
+   "name": "Defence Public School",
+   "niche": "Coaching / school / training academy",
+   "area": "Jaipur",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "https://defencejp.com/",
+   "phone": "",
+   "chips": [
+    "Outdated"
+   ],
+   "findings": [
+    "Footer copyright still says 2012 (looks outdated)."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: Footer copyright still says 2012 (looks outdated). Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "enquiry.defence@gmail.com"
+    ],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A quick idea for Defence Public School's website",
+   "email_body": "Hello Defence Public School team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at coaching businesses in Jaipur, i noticed your website looks like it has not been updated in a while.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Admissions website with enquiry form, course pages and WhatsApp lead capture. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Defence Public School team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website looks like it has not been updated in a while. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-intl-lacoladagourmet",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "intl",
+   "name": "La Colada Gourmet",
+   "niche": "Restaurant / cafe chain",
+   "area": "Miami, USA",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://www.lacoladagourmet.com/",
+   "phone": "+13055825762",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "lacoladagourmet@gmail.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+13055825762"
+    ]
+   },
+   "email_subject": "A quick idea for La Colada Gourmet's website",
+   "email_body": "Hello La Colada Gourmet team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Miami, USA, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi La Colada Gourmet team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-04-intl-joeysitaliancuisine",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "intl",
+   "name": "Joey's Italian Cuisine",
+   "niche": "Restaurant / cafe chain",
+   "area": "Miami, USA",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://joeyswynwood.com/",
+   "phone": "+1-305-438-0488",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "events@joeyswynwood.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+1-305-438-0488"
+    ]
+   },
+   "email_subject": "A quick idea for Joey's Italian Cuisine's website",
+   "email_body": "Hello Joey's Italian Cuisine team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Miami, USA, i had a look at your online presence and see a few quick wins.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Joey's Italian Cuisine team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I had a look at your online presence and see a few quick wins. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
   {
    "id": "2026-12-03-intl-kingsleyssteakcrabhouse",
    "date": "2026-12-03",
