@@ -2,6 +2,54 @@
  "updated": "2026-12-04",
  "leads": [
   {
+   "id": "2026-12-04-intl-legaledgeservices",
+   "date": "2026-12-04",
+   "auto": true,
+   "region": "intl",
+   "name": "Legal Edge Services",
+   "niche": "CA / law / consulting / insurance firm",
+   "area": "Miami, USA",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 750",
+   "site": "https://www.legaledgeservices.com/",
+   "phone": "+1 305-728-5300",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Credible professional website with service pages and enquiry/appointment flow",
+   "price": "USD 350 - 750",
+   "upsell": "Client document portal or reminder automation USD 450+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the credible professional website with service pages and enquiry/appointment flow.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "Info@LegalEdgeServices.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+1 305-728-5300"
+    ]
+   },
+   "email_subject": "A quick idea for Legal Edge Services's website",
+   "email_body": "Hello Legal Edge Services team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at ca businesses in Miami, USA, i had a look at your online presence and see a few quick wins.\n\nI can help with a credible professional website with service pages and enquiry/appointment flow. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Credible professional website with service pages and enquiry/appointment flow. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a ca / law / consulting / insurance firm, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Legal Edge Services team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I had a look at your online presence and see a few quick wins. I can help with a credible professional website with service pages and enquiry/appointment flow. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
    "id": "2026-12-04-local-lakmeacademycgroad",
    "date": "2026-12-04",
    "auto": true,
