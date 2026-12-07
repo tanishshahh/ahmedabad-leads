@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "leads": [
+  {
+   "id": "2026-12-08-india-mrbeans",
+   "date": "2026-12-08",
+   "auto": true,
+   "region": "india",
+   "name": "Mr. Beans",
+   "niche": "Restaurant / cafe chain",
+   "area": "Indore",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 30,000",
+   "site": "https://www.mrbeans.in/",
+   "phone": "+91 731 428 5050",
+   "chips": [
+    "No booking/enquiry",
+    "Weak SEO"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold).",
+    "No meta description (weaker Google snippet)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "INR 12,000 - 30,000",
+   "upsell": "Review + loyalty automation INR 10,000+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@mrbeans.in"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+91 731 428 5050"
+    ]
+   },
+   "email_subject": "A quick idea for Mr. Beans's website",
+   "email_body": "Hello Mr. Beans team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Indore, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "INR 20,000 - 60,000"
+    },
+    {
+     "title": "Local SEO basics",
+     "detail": "Page titles and descriptions, Google Business Profile clean-up, and 'near me' service pages so they show up for local searches.",
+     "price": "INR 5,000 - 12,000 setup, or INR 3,000 - 6,000/month"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Mr. Beans team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-08-india-marvelfitness",
+   "date": "2026-12-08",
+   "auto": true,
+   "region": "india",
+   "name": "Marvel Fitness",
+   "niche": "Gym / salon / spa / events",
+   "area": "Nagpur",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 5,
+   "budget": "INR 10,000 - 20,000",
+   "site": "https://www.marvelfitness.com/",
+   "phone": "+91-9834007388",
+   "chips": [
+    "Needs manual review",
+    "Not mobile friendly"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually.",
+    "No mobile viewport setting found in the page source."
+   ],
+   "offer": "Membership / booking website with WhatsApp and offers page",
+   "price": "INR 10,000 - 20,000",
+   "upsell": "Membership renewal reminder automation INR 10,000+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the membership / booking website with whatsapp and offers page.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "+91-9834007388"
+    ]
+   },
+   "email_subject": "A quick idea for Marvel Fitness's website",
+   "email_body": "Hello Marvel Fitness team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at gym businesses in Nagpur, i noticed your website does not seem to be set up for mobile screens.\n\nI can help with a membership / booking website with WhatsApp and offers page. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Mobile-first redesign",
+     "detail": "Most local searches happen on phones. Rebuild layouts for small screens: readable text, big tap targets, faster loading, clear services and contact sections.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Membership renewal reminder automation INR 10,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a gym / salon / spa / events, new enquiries are what pay the bills, so start with 'Mobile-first redesign' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Marvel Fitness team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website does not seem to be set up for mobile screens. I can help with a membership / booking website with whatsapp and offers page. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-08-intl-lovengyros",
+   "date": "2026-12-08",
+   "auto": true,
+   "region": "intl",
+   "name": "Love 'N Gyros",
+   "niche": "Restaurant / cafe chain",
+   "area": "Miami, USA",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://www.lovengyros.com/",
+   "phone": "+1-305-549-8802",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@lovengyros.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+1-305-549-8802",
+     "+13055498802"
+    ]
+   },
+   "email_subject": "A quick idea for Love 'N Gyros's website",
+   "email_body": "Hello Love 'N Gyros team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Miami, USA, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Love 'N Gyros team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-08-intl-pontevecchioristoranteep",
+   "date": "2026-12-08",
+   "auto": true,
+   "region": "intl",
+   "name": "Ponte Vecchio Ristorante e Pizzeria",
+   "niche": "Restaurant / cafe chain",
+   "area": "Miami, USA",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "USD 350 - 900",
+   "site": "https://pontevecchiomiami.com/",
+   "phone": "+1-786-313-3800",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "+1-786-313-3800"
+    ]
+   },
+   "email_subject": "A quick idea for Ponte Vecchio Ristorante e Pizzeria's website",
+   "email_body": "Hello Ponte Vecchio Ristorante e Pizzeria team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Miami, USA, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Ponte Vecchio Ristorante e Pizzeria team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
   {
    "id": "2026-12-07-india-hitbullseyesector34catmb",
    "date": "2026-12-07",
