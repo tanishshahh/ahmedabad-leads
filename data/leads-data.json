@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "leads": [
+  {
+   "id": "2026-12-09-intl-threestory",
+   "date": "2026-12-09",
+   "auto": true,
+   "region": "intl",
+   "name": "Three Story",
+   "niche": "Restaurant / cafe chain",
+   "area": "Dublin, Ireland",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 8,
+   "budget": "USD 350 - 900",
+   "site": "http://threestorey.ie/",
+   "phone": "",
+   "chips": [
+    "No HTTPS",
+    "No booking/enquiry",
+    "Outdated"
+   ],
+   "findings": [
+    "Site is not served over HTTPS (browser shows 'Not secure').",
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold).",
+    "Footer copyright still says 1997 (looks outdated)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: Site is not served over HTTPS (browser shows 'Not secure'). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "enquiries@domainrecover.net"
+    ],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A quick idea for Three Story's website",
+   "email_body": "Hello Three Story team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Dublin, Ireland, i noticed your website shows a 'Not secure' warning in browsers.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Security and trust fix",
+     "detail": "Install an SSL certificate and force HTTPS so browsers stop showing 'Not secure' on forms. Usually 1-2 days; best bundled with a redesign.",
+     "price": "USD 50 - 150"
+    },
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "USD 300 - 600"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Security and trust fix' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Three Story team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website shows a 'Not secure' warning in browsers. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-09-intl-briancrowecosolicitors",
+   "date": "2026-12-09",
+   "auto": true,
+   "region": "intl",
+   "name": "Brian Crowe & Co. Solicitors",
+   "niche": "CA / law / consulting / insurance firm",
+   "area": "Dublin, Ireland",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 750",
+   "site": "https://bcrowe.ie/",
+   "phone": "+353 1 4911380",
+   "chips": [
+    "No booking/enquiry"
+   ],
+   "findings": [
+    "No online booking, enquiry or management system found (a custom booking/CRM system can be sold)."
+   ],
+   "offer": "Credible professional website with service pages and enquiry/appointment flow",
+   "price": "USD 350 - 750",
+   "upsell": "Client document portal or reminder automation USD 450+",
+   "pitch": "Lead with: No online booking, enquiry or management system found (a custom booking/CRM system can be sold). Then show a quick mock/fix and the credible professional website with service pages and enquiry/appointment flow.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@bcrowe.ie"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+353 1 4911380",
+     "014911380",
+     "+35314911380"
+    ]
+   },
+   "email_subject": "A quick idea for Brian Crowe & Co. Solicitors's website",
+   "email_body": "Hello Brian Crowe & Co. Solicitors team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at ca businesses in Dublin, Ireland, i noticed your website has no online booking or enquiry system, so enquiries may be getting lost.\n\nI can help with a credible professional website with service pages and enquiry/appointment flow. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Credible professional website with service pages and enquiry/appointment flow. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a ca / law / consulting / insurance firm, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Brian Crowe & Co. Solicitors team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website has no online booking or enquiry system, so enquiries may be getting lost. I can help with a credible professional website with service pages and enquiry/appointment flow. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-09-intl-bastible",
+   "date": "2026-12-09",
+   "auto": true,
+   "region": "intl",
+   "name": "Bastible",
+   "niche": "Restaurant / cafe chain",
+   "area": "Dublin, Ireland",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "USD 350 - 900",
+   "site": "https://www.bastible.com/",
+   "phone": "",
+   "chips": [
+    "Needs manual review"
+   ],
+   "findings": [
+    "The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: The site builds its content with JavaScript, so contact/booking features could not be checked automatically. Open it and review manually. Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": true,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "reservations@bastible.com"
+    ],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A quick idea for Bastible's website",
+   "email_body": "Hello Bastible team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Dublin, Ireland, i had a look at your online presence and see a few quick wins.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Bastible team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I had a look at your online presence and see a few quick wins. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
   {
    "id": "2026-12-08-intl-piolabrickell",
    "date": "2026-12-08",
