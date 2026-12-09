@@ -2,6 +2,223 @@
  "updated": "2026-12-10",
  "leads": [
   {
+   "id": "2026-12-10-local-cabanalounge",
+   "date": "2026-12-10",
+   "auto": true,
+   "region": "local",
+   "name": "cabana lounge",
+   "niche": "Restaurant / cafe chain",
+   "area": "ahmedabad",
+   "lat": 23.03557,
+   "lon": 72.50614,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 30,000",
+   "site": "",
+   "phone": "+919998822297",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "INR 12,000 - 30,000",
+   "upsell": "Review + loyalty automation INR 10,000+",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": [
+     "+919998822297"
+    ]
+   },
+   "email_subject": "A website for cabana lounge",
+   "email_body": "Hello cabana lounge team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at restaurant businesses in ahmedabad, i could not find an official website for cabana lounge when searching online.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Review + loyalty automation INR 10,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi cabana lounge team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for cabana lounge when searching online. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-10-local-shreejikrupavadapav",
+   "date": "2026-12-10",
+   "auto": true,
+   "region": "local",
+   "name": "Shreeji krupa vadapav",
+   "niche": "Restaurant / cafe chain",
+   "area": "Ahmedabad",
+   "lat": 23.04234,
+   "lon": 72.54919,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 30,000",
+   "site": "",
+   "phone": "",
+   "chips": [
+    "No website"
+   ],
+   "findings": [
+    "A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "INR 12,000 - 30,000",
+   "upsell": "Review + loyalty automation INR 10,000+",
+   "pitch": "Lead with: A web search found no website of their own, only directory or social listings (confirm on Google Maps before pitching). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": true,
+   "site_source": "none",
+   "contacts": {
+    "emails": [],
+    "whatsapp": "",
+    "phones": []
+   },
+   "email_subject": "A website for Shreeji krupa vadapav",
+   "email_body": "Hello Shreeji krupa vadapav team,\n\nMy name is Tanish. I'm a freelance web developer based in Shivranjani, Ahmedabad.\n\nWhile looking at restaurant businesses in Ahmedabad, i could not find an official website for Shreeji krupa vadapav when searching online.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Starter business website (4-6 pages)",
+     "detail": "Home, services, about/team, gallery and contact pages, built mobile-first, with Google Maps, tap-to-call and a WhatsApp button. Add a Google Business Profile link so people searching their name find one official page. Usually live in 7-10 days.",
+     "price": "INR 12,000 - 25,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Review + loyalty automation INR 10,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Starter business website (4-6 pages)' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Shreeji krupa vadapav team, I'm Tanish, a freelance web developer in Shivranjani, Ahmedabad. I could not find an official website for Shreeji krupa vadapav when searching online. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-10-india-mountcarmelschool",
+   "date": "2026-12-10",
+   "auto": true,
+   "region": "india",
+   "name": "Mount Carmel School",
+   "niche": "Coaching / school / training academy",
+   "area": "Chandigarh",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 6,
+   "budget": "INR 12,000 - 25,000",
+   "site": "http://mountcarmelchd.org/",
+   "phone": "0172-2630145",
+   "chips": [
+    "No HTTPS",
+    "Outdated"
+   ],
+   "findings": [
+    "Site is not served over HTTPS (browser shows 'Not secure').",
+    "Footer copyright still says 2017 (looks outdated)."
+   ],
+   "offer": "Admissions website with enquiry form, course pages and WhatsApp lead capture",
+   "price": "INR 12,000 - 25,000",
+   "upsell": "Fee reminder / enquiry CRM automation INR 10,000+",
+   "pitch": "Lead with: Site is not served over HTTPS (browser shows 'Not secure'). Then show a quick mock/fix and the admissions website with enquiry form, course pages and whatsapp lead capture.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "info@mountcarmelchd.org",
+     "help@webkrafts.in",
+     "mountcrmelchd@gmail.com"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "0172-2630145"
+    ]
+   },
+   "email_subject": "A quick idea for Mount Carmel School's website",
+   "email_body": "Hello Mount Carmel School team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at coaching businesses in Chandigarh, i noticed your website shows a 'Not secure' warning in browsers.\n\nI can help with a admissions website with enquiry form, course pages and WhatsApp lead capture. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Security and trust fix",
+     "detail": "Install an SSL certificate and force HTTPS so browsers stop showing 'Not secure' on forms. Usually 1-2 days; best bundled with a redesign.",
+     "price": "INR 2,000 - 5,000"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "INR 10,000 - 20,000"
+    },
+    {
+     "title": "Custom CRM / management system",
+     "detail": "Fee reminder / enquiry CRM automation INR 10,000+",
+     "price": "INR 25,000 - 80,000"
+    }
+   ],
+   "ideas_note": "For a coaching / school / training academy, new enquiries are what pay the bills, so start with 'Security and trust fix' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Mount Carmel School team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website shows a 'Not secure' warning in browsers. I can help with a admissions website with enquiry form, course pages and whatsapp lead capture. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
+   "id": "2026-12-10-intl-mistermargherita",
+   "date": "2026-12-10",
+   "auto": true,
+   "region": "intl",
+   "name": "Mister Margherita",
+   "niche": "Restaurant / cafe chain",
+   "area": "Melbourne, Australia",
+   "lat": null,
+   "lon": null,
+   "approx_location": false,
+   "score": 7,
+   "budget": "USD 350 - 900",
+   "site": "https://pizzasouthmelbourne.com.au/",
+   "phone": "+61 3 9682 2287",
+   "chips": [
+    "Outdated"
+   ],
+   "findings": [
+    "Footer copyright still says 2024 (looks outdated)."
+   ],
+   "offer": "Menu + online ordering / table booking site with WhatsApp ordering",
+   "price": "USD 350 - 900",
+   "upsell": "Review + loyalty automation USD 300+",
+   "pitch": "Lead with: Footer copyright still says 2024 (looks outdated). Then show a quick mock/fix and the menu + online ordering / table booking site with whatsapp ordering.",
+   "verify": false,
+   "site_source": "osm",
+   "contacts": {
+    "emails": [
+     "orders@mrmargherita.com.au"
+    ],
+    "whatsapp": "",
+    "phones": [
+     "+61 3 9682 2287",
+     "0396822287",
+     "0396822275"
+    ]
+   },
+   "email_subject": "A quick idea for Mister Margherita's website",
+   "email_body": "Hello Mister Margherita team,\n\nMy name is Tanish. I'm a freelance web developer based in Ahmedabad, India, and I work with businesses remotely.\n\nWhile looking at restaurant businesses in Melbourne, Australia, i noticed your website looks like it has not been updated in a while.\n\nI can help with a menu + online ordering / table booking site with WhatsApp ordering. If it is useful, I will send a free one-page review with three quick fixes, with no obligation.\n\nBest regards,\nTanish\nFreelance web developer, Ahmedabad, India\n\nIf this is not relevant, just reply 'no thanks' and I will not contact you again.",
+   "ideas": [
+    {
+     "title": "Business system / CRM",
+     "detail": "Menu + online ordering / table booking site with WhatsApp ordering. Enquiries, bookings and follow-ups land in one dashboard (and on WhatsApp/email) so nothing is lost, with reminders and a simple customer list.",
+     "price": "USD 600 - 1,800"
+    },
+    {
+     "title": "Content and design refresh",
+     "detail": "Update photos, services, fees and the footer year; give the site a current look without changing its structure.",
+     "price": "USD 300 - 600"
+    }
+   ],
+   "ideas_note": "For a restaurant / cafe chain, new enquiries are what pay the bills, so start with 'Business system / CRM' because it fixes the clearest gap found. Offer the rest as an optional second phase once they see results.",
+   "msg": "Hi Mister Margherita team, I'm Tanish, a freelance web developer based in Ahmedabad, India, who works with clients remotely. I noticed your website looks like it has not been updated in a while. I can help with a menu + online ordering / table booking site with whatsapp ordering. I'd be glad to send a free 1-page audit with quick fixes, no obligation. Shall I send it over?\n\nTanish"
+  },
+  {
    "id": "2026-12-10-local-pkkhausalivealoopurikarn",
    "date": "2026-12-10",
    "auto": true,
